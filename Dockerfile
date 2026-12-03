@@ -24,3 +24,13 @@ CMD ["nginx", "-g", "daemon off;"]
 
 #Para la siguiente práctica:
 #docker build -t minombreimagengithub/2048:latest .  #Creo que es nombre de la imagen que he creado, pero no estoy seguro.
+
+#docker build -t luisgonzaleztrujillo/2048:latest .
+#docker build -t luisgonzaleztrujillo/2048:1.0 .
+#docker login
+#docker push luisgonzaleztrujillo/2048:1.0 
+#docker push luisgonzaleztrujillo/2048:latest          
+
+#No me funciona (rechaza la conexión): https://52.1.217.135/
+
+#¿Qué se hace después de esto?
